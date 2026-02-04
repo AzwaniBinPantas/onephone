@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>OnePhone Admin</title></head>
+<body>
+<h2>Admin Login</h2>
+<input id="email" placeholder="Email">
+<input id="password" type="password">
+<button onclick="login()">Login</button>
+
+<div id="dashboard" style="display:none">
+<h3>Applications</h3>
+<button onclick="pickWinner()">Pick Winner</button>
+<div id="apps"></div>
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
